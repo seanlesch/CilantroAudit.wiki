@@ -4,7 +4,7 @@
 
 1. Go to the `home_page.py` file.
      1. https://github.com/seanlesch/CilantroAudit/blob/master/cilantro_audit/home_page.py for ref
-2. Import your screen like `from cilantro_audit.completed_audits_list_page import CompletedAuditsListPage` at the top of the file
+2. Import your screen like `from cilantro_audit.completed_audits_list_page import CompletedAuditsListPage` at the top of the file. An outline would be `from cilantro_audit.<YOUR_PYTHON_FILE> import <YOUR_PAGE>`.
 
 3. In the `build(self)` method of `CilantroAudit`, add your view to the screen manager like `sm.add_widget(YourPythonClassName(name="NameForYourScreen"))`. If we were trying to add `completed_audits_list_page`, the result would be `sm.add_widget(CompletedAuditsListPage(name="CompletedAuditsListPage"))`.
 4. Now your screen manager should have an entry for `CompletedAuditsListPage`. This `String` is how you will be referencing in your other Python/kv files.
